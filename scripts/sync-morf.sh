@@ -3,7 +3,7 @@
 # depuis morfTools. morfSync n'embarque PAS morfBeacon (il a sa propre annonce de
 # présence, hsh::Beacon) : seul le coeur de déploiement est vendoré ici.
 #
-# Source par défaut : le dossier parent du projet (ex. 01-Travail/).
+# Source par défaut : le dossier parent du projet (ex. le dossier sandbox).
 # Surcharge possible : MORF_SRC_BASE=/chemin/vers/les/depots scripts/sync-morf.sh
 set -euo pipefail
 
