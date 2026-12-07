@@ -4,6 +4,12 @@ Toutes les évolutions notables de morfSync sont consignées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ;
 versionnage [SemVer](https://semver.org/lang/fr/).
 
+## [0.9.3] - 2026-12-07
+
+### Fixed
+
+- CI workflows regenerated: they now run on a push to any branch (dev, feature, merge into main) and on a v* tag whose commit has no successful run yet, and the packages of a release are downloaded from that run, never built locally.
+
 ## [0.9.2] - 2026-12-01
 
 ### Changed
